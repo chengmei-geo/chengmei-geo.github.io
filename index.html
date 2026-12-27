@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Research, publications, and academic work by Cheng Mei, Lamont-Brinson Postdoctoral Fellow at Lamont-Doherty Earth Observatory.">
+  <title>Cheng Mei — Geophysics &amp; Geomechanics</title>
+  <style>
+    :root { --ink:#172827; --muted:#596966; --paper:#f6f7f3; --card:#fff; --line:#dce5df; --accent:#167a68; --soft:#e7f2ed; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.65 "Avenir Next", Avenir, "Segoe UI", sans-serif; }
+    a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:3px; }
+    a:hover { color:#0d564a; }
+    .shell { width:min(1060px, calc(100% - 44px)); margin:auto; }
+    header { display:flex; align-items:center; justify-content:space-between; gap:24px; padding:23px 0; border-bottom:1px solid var(--line); }
+    .brand { font-weight:700; letter-spacing:-.03em; color:var(--ink); text-decoration:none; }
+    nav { display:flex; flex-wrap:wrap; gap:22px; font-size:.92rem; }
+    nav a { color:var(--muted); text-decoration:none; }
+    nav a:hover { color:var(--ink); }
+    main { padding:54px 0 78px; }
+    .hero { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(230px,.7fr); gap:52px; align-items:center; padding:32px 0 62px; }
+    .eyebrow { color:var(--accent); text-transform:uppercase; letter-spacing:.14em; font-size:.76rem; font-weight:700; }
+    h1 { font-family:Georgia, "Times New Roman", serif; font-size:clamp(2.8rem,7vw,5.25rem); line-height:1.02; letter-spacing:-.055em; font-weight:500; margin:14px 0 20px; }
+    .lead { font-size:1.18rem; color:#334541; max-width:670px; }
+    .hero-note { border-left:3px solid #8bbba9; padding:14px 0 14px 20px; color:var(--muted); font-size:.94rem; }
+    .hero-note strong { display:block; color:var(--ink); font-size:1.05rem; margin-bottom:5px; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:26px; }
+    .button { display:inline-block; border:1px solid var(--accent); border-radius:5px; padding:10px 16px; text-decoration:none; font-weight:650; }
+    .button.primary { background:var(--accent); color:#fff; }
+    .button.secondary { color:var(--accent); }
+    section { scroll-margin-top:28px; padding:43px 0; border-top:1px solid var(--line); }
+    .section-head { display:flex; justify-content:space-between; align-items:baseline; gap:16px; margin-bottom:24px; }
+    h2 { font:500 clamp(1.8rem,4vw,2.45rem)/1.2 Georgia, "Times New Roman", serif; letter-spacing:-.035em; margin:0; }
+    .section-kicker { color:var(--muted); font-size:.88rem; }
+    .research-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:15px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:7px; padding:21px; }
+    .card h3 { margin:0 0 9px; font:600 1.08rem/1.35 "Avenir Next", Avenir, "Segoe UI", sans-serif; }
+    .card p { margin:0; color:var(--muted); font-size:.94rem; }
+    .tag { display:inline-block; color:var(--accent); background:var(--soft); border-radius:3px; padding:2px 8px; margin-bottom:13px; font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; font-weight:700; }
+    .pub-list { list-style:none; padding:0; margin:0; }
+    .pub { display:grid; grid-template-columns:80px 1fr; gap:18px; padding:19px 0; border-top:1px solid var(--line); }
+    .pub:first-child { border-top:0; }
+    .year { color:var(--accent); font-weight:700; }
+    .pub-title { font-weight:650; }
+    .pub-meta { display:block; color:var(--muted); margin-top:3px; font-size:.94rem; }
+    .pub-links { display:block; margin-top:7px; font-size:.88rem; }
+    .about { display:grid; grid-template-columns:1.2fr .8fr; gap:32px; }
+    .about p { margin-top:0; }
+    .facts { border-left:1px solid var(--line); padding-left:24px; }
+    .facts p { margin:0 0 11px; color:var(--muted); }
+    .facts strong { color:var(--ink); }
+    .contact { background:var(--soft); border-radius:8px; padding:25px; display:flex; justify-content:space-between; gap:20px; align-items:center; }
+    .contact p { margin:5px 0 0; color:var(--muted); }
+    footer { border-top:1px solid var(--line); padding:20px 0 30px; color:var(--muted); font-size:.84rem; display:flex; justify-content:space-between; gap:16px; }
+    @media (max-width:720px) { header { align-items:flex-start; flex-direction:column; gap:12px; } nav { gap:14px; } main { padding-top:30px; } .hero,.about { grid-template-columns:1fr; gap:24px; } .hero { padding-top:10px; } .research-grid { grid-template-columns:1fr; } .facts { border-left:0; border-top:1px solid var(--line); padding:20px 0 0; } .pub { grid-template-columns:54px 1fr; gap:12px; } .contact { align-items:flex-start; flex-direction:column; } footer { flex-direction:column; } }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header>
+      <a class="brand" href="#top">Cheng Mei</a>
+      <nav aria-label="Main navigation">
+        <a href="#research">Research</a><a href="#publications">Publications</a><a href="#about">About</a><a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <main id="top">
+      <div class="hero">
+        <div>
+          <div class="eyebrow">Geophysics · Geomechanics</div>
+          <h1>Hello, I’m<br>Cheng Mei.</h1>
+          <p class="lead">I study earthquakes and the mechanics of the Earth, with a focus on how rock friction and fluid interactions shape seismicity and other geophysical processes. I combine theory, numerical modeling, and laboratory experiments.</p>
+          <div class="actions"><a class="button primary" href="#publications">Browse publications</a><a class="button secondary" href="#about">About me</a></div>
+        </div>
+        <aside class="hero-note"><strong>Lamont–Brinson Postdoctoral Fellow</strong>Lamont-Doherty Earth Observatory<br>Columbia University</aside>
+      </div>
+
+      <section id="research">
+        <div class="section-head"><h2>Research</h2><span class="section-kicker">Questions I’m working on</span></div>
+        <div class="research-grid">
+          <article class="card"><span class="tag">Seismicity</span><h3>Earthquake physics</h3><p>Understanding the physical processes that govern earthquake nucleation, rupture, and seismic behavior.</p></article>
+          <article class="card"><span class="tag">Human activity</span><h3>Induced seismicity</h3><p>Studying how subsurface operations and changing conditions can trigger or influence earthquakes.</p></article>
+          <article class="card"><span class="tag">Faults &amp; fluids</span><h3>Rock friction and fluid interactions</h3><p>Exploring how friction, fluids, and evolving rock properties interact in the Earth’s subsurface.</p></article>
+        </div>
+      </section>
+
+      <section id="publications">
+        <div class="section-head"><h2>Selected publications</h2><span class="section-kicker">Newest first</span></div>
+        <p>Publication list coming soon. A Google Scholar profile link can be added here; send me the URL whenever you’re ready.</p>
+      </section>
+
+      <section id="about">
+        <div class="section-head"><h2>About</h2><span class="section-kicker">A little more context</span></div>
+        <div class="about">
+          <div><p>Dr. Cheng Mei is the Lamont–Brinson Postdoctoral Fellow at the Lamont-Doherty Earth Observatory of Columbia University. Previously, he was a postdoctoral scholar at Stanford University and Northwestern University. He earned his Ph.D. from Nanyang Technological University.</p><p>His research focuses on geophysics and geomechanics, with an emphasis on earthquakes, induced seismicity, geothermal energy, landslides, underground excavation, and rock-fluid interactions. His work integrates theoretical analysis, numerical modeling, and laboratory experiments to address fundamental and applied problems in the Earth system.</p><p>CV and publication details will be added here.</p></div>
+          <div class="facts"><p><strong>Current position</strong><br>Lamont–Brinson Postdoctoral Fellow<br>Lamont-Doherty Earth Observatory, Columbia University</p><p><strong>Previous positions</strong><br>Stanford University · Northwestern University</p><p><strong>Education</strong><br>Ph.D., Nanyang Technological University</p><p><strong>Research interests</strong><br>Earthquake physics · Induced seismicity · Rock friction · Rock-fluid interactions</p><p><strong>Google Scholar</strong><br>Profile link to be added</p></div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="contact"><div><h2>Get in touch</h2><p>For research questions, collaboration, or speaking inquiries.</p></div><div><a class="button primary" href="mailto:chengmei.official@gmail.com">chengmei.official@gmail.com</a><br><a href="mailto:cmei@ldeo.columbia.edu">cmei@ldeo.columbia.edu</a></div></div>
+      </section>
+    </main>
+    <footer><span>© <span id="year"></span> Cheng Mei</span><span>Lamont-Doherty Earth Observatory · Columbia University</span></footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
