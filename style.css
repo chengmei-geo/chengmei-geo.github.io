@@ -1,13 +1,13 @@
 * { box-sizing: border-box; }
 :root {
   color-scheme: light;
-  --background: #e7ddcf;
-  --panel: #f7f8fa;
-  --ink: #171819;
+  --background: #F5F1E8;
+  --panel: #FAFAF8;
+  --ink: #202020;
   --muted: #55504c;
-  --accent: #786457;
-  --line: #9a9fa9;
-  --soft: #e8e5e4;
+  --accent: #88745F;
+  --line: #c6bfb3;
+  --soft: #ede7df;
 }
 body {
   margin: 0;
@@ -86,7 +86,7 @@ nav {
   padding: 11px 18px;
 }
 nav a {
-  color: #17130f;
+  color: #ffffff;
   text-decoration: none;
   font-size: 14px;
   font-weight: 600;
@@ -122,15 +122,15 @@ a:focus-visible { outline: 2px solid #5b493b; outline-offset: 3px; }
   gap: 14px;
   min-height: 72px;
   padding: 12px 16px;
-  background: linear-gradient(135deg, #b8aca3, #d0c6bf);
-  border: 1px solid #b6aaa1;
+  background: linear-gradient(135deg, #DDD2C5, #DDD2C5);
+  border: 1px solid #cbbdaf;
   border-radius: 15px;
   box-shadow: 0 6px 13px #54453420;
   color: var(--ink);
   text-decoration: none;
   font-weight: 700;
 }
-.topic:hover { background: #d2c6ba; color: var(--ink); }
+.topic:hover { background: #e7ddcf; color: var(--ink); }
 .topic svg { width: 41px; height: 42px; flex: none; fill: none; stroke: #615247; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
 .appointments {
   border: 1px solid #ded9d4;
