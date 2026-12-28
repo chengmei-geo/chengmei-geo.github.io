@@ -159,3 +159,23 @@ footer { border-top: 1px solid #d8d2cb; padding: 18px 30px; color: var(--muted);
   nav { width: 100%; border-radius: 16px 16px 0 0; }
   .topic-grid { grid-template-columns: 1fr; }
 }
+.research-figure {
+  margin: 22px 0 32px;
+  padding: 14px;
+  background: #fff;
+  border: 1px solid #ded9d4;
+  border-radius: 12px;
+}
+.research-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 760px;
+  object-fit: contain;
+}
+.research-figure figcaption {
+  margin-top: 10px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+}
