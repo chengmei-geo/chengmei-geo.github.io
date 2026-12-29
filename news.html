@@ -18,18 +18,31 @@
 .news-card time { display: block; color: #625b55; font-size: .95rem; margin-bottom: .55rem; }
 .news-card h3 { color: #24211e; font-size: 1.2rem; line-height: 1.35; margin: 0 0 .4rem; font-weight: 700; }
 .news-card p { color: #625b55; margin: 0; line-height: 1.5; }
+
+.news-feed { max-height: 72vh; }
+.news-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(130px, 29%); align-items: center; gap: 1.25rem; }
+.news-card figure { margin: 0; }
+.news-card figure a { display: block; border-radius: 9px; overflow: hidden; }
+.news-card img { display: block; width: 100%; height: auto; }
+.news-card .poster img { max-height: 190px; object-fit: contain; background: #f2eee7; }
+@media (max-width: 760px) {
+  .news-card { grid-template-columns: 1fr; gap: .8rem; }
+  .news-card figure { max-width: 360px; }
+}
 </style>
 </head>
 <body><div class="layout"><aside class="profile" aria-label="Cheng Mei profile"><img src="natural-smile.svg?v=2" alt="Cheng Mei" class="avatar"><h2>Cheng Mei</h2><div class="badges"><span>Lamont–Brinson Postdoctoral Fellow</span><span>Lamont-Doherty Earth Observatory<br>Columbia University</span></div><div class="socials"><a href="https://scholar.google.com.sg/citations?user=Ul24OU4AAAAJ&amp;hl=en" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z M6 12v5q6 5 12 0v-5 M22 9v7"/></svg></a><a href="https://lamont.columbia.edu/directory/cheng-mei" aria-label="Lamont profile" title="Lamont profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16 M6 18V9h12v9 M3 8l9-5 9 5z M9 11v5 M15 11v5"/></svg></a><a href="https://www.linkedin.com/in/cheng-mei-b68371377/" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9v10 M5 5v1 M10 19V9h3v2q1-2 4-2 3 0 3 4v6"/></svg></a><a href="https://orcid.org/0000-0001-9213-7132" aria-label="ORCID profile" title="ORCID profile"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><text x="12" y="16" text-anchor="middle" style="fill:currentColor;stroke:none;font-family:Arial,sans-serif;font-size:11px;font-weight:600">iD</text></svg></a><a href="https://analytics.google.com/" aria-label="Google Analytics dashboard (sign in required)" title="Google Analytics"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17v3 M12 11v9 M19 4v16" style="stroke-width:2.6;stroke-linecap:round"/></svg></a></div></aside><div class="panel"><header><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="research.html">Research</a><a href="project.html">Project</a><a href="publications.html">Publications</a><a href="presentations.html">Presentations</a><a href="news.html" aria-current="page">News</a></nav></header><main><h1 id="news-heading">News</h1>
 <div class="news-feed" role="region" aria-labelledby="news-heading" tabindex="0">
   <article class="news-card">
-    <time datetime="2026-12-11">December 11, 2026</time>
+    <div class="news-copy"><time datetime="2026-12-11">December 11, 2026</time>
     <h3>Grain-Size Evolution Governs Frictional Stability and Complex Fault Slip</h3>
-    <p>AGU Presentation · San Francisco, US</p>
+    <p>AGU Presentation · San Francisco, US</p></div>
+    <figure class="poster"><a href="news-agu-poster.jpg" aria-label="View full AGU research poster"><img src="news-agu-poster.jpg" alt="AGU research poster on grain-size evolution and frictional stability" loading="lazy"></a></figure>
   </article>
   <article class="news-card">
-    <time datetime="2026-11-04">November 4, 2026</time>
+    <div class="news-copy"><time datetime="2026-11-04">November 4, 2026</time>
     <h3>Numerical Modeling of Injection-Induced Seismicity on Rough Faults</h3>
-    <p>Invited talk for Fall 2026 Seminar Series, Gerald May Department of Civil, Construction and Environmental Engineering, University of New Mexico</p>
+    <p>Invited talk for Fall 2026 Seminar Series, Gerald May Department of Civil, Construction and Environmental Engineering, University of New Mexico</p></div>
+    <figure><a href="news-unm-seminar.jpg" aria-label="View full seminar photograph"><img src="news-unm-seminar.jpg" alt="Cheng Mei presenting a seminar to an audience" loading="lazy"></a></figure>
   </article>
 </div></main><footer>Cheng Mei · Geophysics &amp; Geomechanics<br>Lamont-Doherty Earth Observatory, Columbia University</footer></div></div></body></html>
