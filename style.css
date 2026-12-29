@@ -58,10 +58,9 @@ body {
 .socials {
   display: flex;
   justify-content: center;
-  gap: 9px;
-  border-top: 1px solid #88817b;
-  margin-top: 30px;
-  padding-top: 30px;
+  gap: 10px;
+  margin-top: 24px;
+  padding-top: 0;
 }
 .socials a {
   display: grid;
@@ -171,7 +170,7 @@ footer { border-top: 1px solid #d8d2cb; padding: 18px 30px; color: var(--muted);
   .profile { position: static; margin-bottom: 16px; padding: 22px; }
   .avatar { width: 145px; margin: auto; }
   .profile h2 { margin: 12px 0 8px; }
-  .socials { margin-top: 16px; padding-top: 15px; }
+  .socials { margin-top: 18px; padding-top: 0; }
   header { justify-content: center; }
   nav { width: 100%; border-radius: 16px 16px 0 0; }
   .topic-grid { grid-template-columns: 1fr; }
